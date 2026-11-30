@@ -56,22 +56,22 @@ wanessa = {
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-two-mauve-39.vercel.app/api?username=wanessasfernandes&show_icons=true&include_all_commits=true&hide=issues&locale=pt-br&custom_title=Atividade%20no%20GitHub&ring_color=BF00FF&title_color=BF00FF&text_color=E6EDF3&icon_color=BF00FF&bg_color=0D1117&border_color=3B1260&border_radius=10">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-two-mauve-39.vercel.app/api?username=wanessasfernandes&show_icons=true&include_all_commits=true&hide=issues&locale=pt-br&custom_title=Atividade%20no%20GitHub&ring_color=8A00C2&title_color=8A00C2&text_color=1F2328&icon_color=8A00C2&bg_color=FFFFFF&border_color=E5CCF5&border_radius=10">
-    <img height="165" src="https://github-readme-stats-two-mauve-39.vercel.app/api?username=wanessasfernandes&show_icons=true&include_all_commits=true&hide=issues&locale=pt-br&custom_title=Atividade%20no%20GitHub&ring_color=8A00C2&title_color=8A00C2&text_color=1F2328&icon_color=8A00C2&bg_color=FFFFFF&border_color=E5CCF5&border_radius=10" alt="Atividade no GitHub">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-two-mauve-39.vercel.app/api?username=wanessadsfernandes&show_icons=true&include_all_commits=true&hide=issues&locale=pt-br&custom_title=Atividade%20no%20GitHub&ring_color=BF00FF&title_color=BF00FF&text_color=E6EDF3&icon_color=BF00FF&bg_color=0D1117&border_color=3B1260&border_radius=10">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-two-mauve-39.vercel.app/api?username=wanessadsfernandes&show_icons=true&include_all_commits=true&hide=issues&locale=pt-br&custom_title=Atividade%20no%20GitHub&ring_color=8A00C2&title_color=8A00C2&text_color=1F2328&icon_color=8A00C2&bg_color=FFFFFF&border_color=E5CCF5&border_radius=10">
+    <img height="165" src="https://github-readme-stats-two-mauve-39.vercel.app/api?username=wanessadsfernandes&show_icons=true&include_all_commits=true&hide=issues&locale=pt-br&custom_title=Atividade%20no%20GitHub&ring_color=8A00C2&title_color=8A00C2&text_color=1F2328&icon_color=8A00C2&bg_color=FFFFFF&border_color=E5CCF5&border_radius=10" alt="Atividade no GitHub">
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-two-mauve-39.vercel.app/api/top-langs/?username=wanessasfernandes&layout=compact&langs_count=6&count_private=true&locale=pt-br&ring_color=BF00FF&title_color=BF00FF&text_color=E6EDF3&icon_color=BF00FF&bg_color=0D1117&border_color=3B1260&border_radius=10">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-two-mauve-39.vercel.app/api/top-langs/?username=wanessasfernandes&layout=compact&langs_count=6&count_private=true&locale=pt-br&ring_color=8A00C2&title_color=8A00C2&text_color=1F2328&icon_color=8A00C2&bg_color=FFFFFF&border_color=E5CCF5&border_radius=10">
-    <img height="165" src="https://github-readme-stats-two-mauve-39.vercel.app/api/top-langs/?username=wanessasfernandes&layout=compact&langs_count=6&count_private=true&locale=pt-br&ring_color=8A00C2&title_color=8A00C2&text_color=1F2328&icon_color=8A00C2&bg_color=FFFFFF&border_color=E5CCF5&border_radius=10" alt="Linguagens mais usadas">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-two-mauve-39.vercel.app/api/top-langs/?username=wanessadsfernandes&layout=compact&langs_count=6&count_private=true&locale=pt-br&ring_color=BF00FF&title_color=BF00FF&text_color=E6EDF3&icon_color=BF00FF&bg_color=0D1117&border_color=3B1260&border_radius=10">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats-two-mauve-39.vercel.app/api/top-langs/?username=wanessadsfernandes&layout=compact&langs_count=6&count_private=true&locale=pt-br&ring_color=8A00C2&title_color=8A00C2&text_color=1F2328&icon_color=8A00C2&bg_color=FFFFFF&border_color=E5CCF5&border_radius=10">
+    <img height="165" src="https://github-readme-stats-two-mauve-39.vercel.app/api/top-langs/?username=wanessadsfernandes&layout=compact&langs_count=6&count_private=true&locale=pt-br&ring_color=8A00C2&title_color=8A00C2&text_color=1F2328&icon_color=8A00C2&bg_color=FFFFFF&border_color=E5CCF5&border_radius=10" alt="Linguagens mais usadas">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wanessasfernandes/wanessasfernandes/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wanessasfernandes/wanessasfernandes/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/wanessasfernandes/wanessasfernandes/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wanessadsfernandes/wanessadsfernandes/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/wanessadsfernandes/wanessadsfernandes/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/wanessadsfernandes/wanessadsfernandes/output/github-contribution-grid-snake.svg">
   </picture>
 </p>
 
